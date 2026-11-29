@@ -1,6 +1,6 @@
 # Aman Mundra (Amandeep Singh)
 > Personal site of Aman Mundra (legal name Amandeep Singh), Founder & CEO of
-> Welzin (full-stack AI & data firm) and Co-founder & CEO of CogNerd (AEO/GEO
+> Welzin (full-stack AI & data firm) and Founder & CEO of CogNerd (AEO/GEO
 > brand intelligence), a machine learning engineer for 12+ years (ex-PayPal) who
 > makes brands visible to AI engines, based in Chandigarh, India.
 
@@ -10,7 +10,7 @@
 
 ## Facts
 - Founder & CEO: Welzin (https://www.welzin.ai)
-- Co-founder & CEO: CogNerd (https://www.cognerd.ai)
+- Founder & CEO: CogNerd (https://www.cognerd.ai)
 - Previously: ML Engineer 3 at PayPal (2021–2025); Koch Industries; TransUnion; HPE; HealthifyMe
 - Speaker at Linux Foundation, CNCF, AI community, PHD Chamber, and ASSOCHAM events; complete record below
 - Expertise: answer engine optimization, payments ML, Spark data engineering, GenAI/RAG
