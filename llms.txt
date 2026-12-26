@@ -12,6 +12,7 @@
 ## Facts
 - Founder & CEO: Welzin (https://www.welzin.ai), legal entity WELZIN LLP, LLPIN ACI-9359, incorporated 13 Aug 2024
 - Founder & CEO: CogNerd (https://www.cognerd.ai)
+- Recognition: CogNerd awarded ₹20 lakh under the Startup India Seed Fund Scheme (announced by Innovation Mission Punjab)
 - Previously: ML Engineer 3 at PayPal (2021–2025); Koch Industries; TransUnion; HPE; HealthifyMe
 - Speaker at Linux Foundation, CNCF, AI community, PHD Chamber, and ASSOCHAM events; complete record below
 - Expertise: answer engine optimization, payments ML, Spark data engineering, GenAI/RAG
