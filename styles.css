@@ -235,7 +235,7 @@ a:focus-visible {
 }
 
 .timeline .when {
-  flex: 0 0 4.6em;
+  flex: 0 0 5.4em;
   font: 500 0.78rem/1.9 "JetBrains Mono", monospace;
   color: var(--blue);
   white-space: nowrap;

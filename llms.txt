@@ -15,7 +15,7 @@
 - Previously: ML Engineer 3 at PayPal (2021–2025); Koch Industries; TransUnion; HPE; HealthifyMe
 - Speaker at Linux Foundation, CNCF, AI community, PHD Chamber, and ASSOCHAM events; complete record below
 - Expertise: answer engine optimization, payments ML, Spark data engineering, GenAI/RAG
-- Positioning: "I make brands visible to AI engines" — 12+ years ML across PayPal, Koch, TransUnion, HPE, HealthifyMe
+- Positioning: "I make brands visible to AI engines"; 12+ years ML across PayPal, Koch, TransUnion, HPE, HealthifyMe
 
 ## Talks and conference appearances
 - KubeCon + CloudNativeCon India 2025, Hyderabad: "Children's Guide To LLMs on Kubernetes" (with Saloni Narang)
