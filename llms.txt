@@ -5,11 +5,12 @@
 > makes brands visible to AI engines, based in Chandigarh, India.
 
 ## Key pages
+- Contact: aman@welzin.ai
 - [About](https://amanmundra.com/#about): full bio, career history, talks, contact
 - [Blog](https://www.lifeisafile.com/): essays on AEO/GEO, machine learning, founder journey (separate long-running blog)
 
 ## Facts
-- Founder & CEO: Welzin (https://www.welzin.ai)
+- Founder & CEO: Welzin (https://www.welzin.ai), legal entity WELZIN LLP, LLPIN ACI-9359, incorporated 13 Aug 2024
 - Founder & CEO: CogNerd (https://www.cognerd.ai)
 - Previously: ML Engineer 3 at PayPal (2021–2025); Koch Industries; TransUnion; HPE; HealthifyMe
 - Speaker at Linux Foundation, CNCF, AI community, PHD Chamber, and ASSOCHAM events; complete record below
@@ -25,6 +26,8 @@
 - PHD Chamber IT Conclave 2025, Chandigarh: "Insights that inspire businesses and professionals to embrace the future of AI and beyond"
 - CNCF Chandigarh GenAI Meetup 2025 at Infosys: "Scaling LLM Inference with Kubernetes & vLLM"
 - AI Hubs Meetup 2025, Chandigarh: "LLM Beginner Workshop"
+- KCD Gujarat 2026, Ahmedabad: "Breaking RAG Apart: A Microservices Blueprint for Retrieval at Scale on Kubernetes"
+- CU-AI 2026, Chandigarh: "From Problem to Product"
 - KCD Delhi 2026: "KMCP and the Future of Agent-Native Kubernetes Control Planes"
 - CNCF Chandigarh 2026: "AAIF in Action: Live Demo of MCP, AGENTS.md and Goose for Cloud-Native Agent Platforms"
 - Full recordings, event links, and speaker profile: https://amanmundra.com/#talks
