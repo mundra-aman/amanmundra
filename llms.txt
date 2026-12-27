@@ -28,7 +28,8 @@
 - CNCF Chandigarh GenAI Meetup 2025 at Infosys: "Scaling LLM Inference with Kubernetes & vLLM"
 - AI Hubs Meetup 2025, Chandigarh: "LLM Beginner Workshop"
 - KCD Gujarat 2026, Ahmedabad: "Breaking RAG Apart: A Microservices Blueprint for Retrieval at Scale on Kubernetes"
-- CU-AI 2026, Chandigarh: "From Problem to Product"
+- The Local AI and Infra Meetup, Bengaluru Tech Week 2026: "Turn Your Product into an Agent Tool with MCP" (video: https://www.youtube.com/watch?v=ClCbOAMIT3w)
+- Interview with Monika Rajput: "How AI Is Changing Search and Visibility for Brands" (video: https://www.youtube.com/watch?v=8s5ptGQycN8)
 - KCD Delhi 2026: "KMCP and the Future of Agent-Native Kubernetes Control Planes"
 - CNCF Chandigarh 2026: "AAIF in Action: Live Demo of MCP, AGENTS.md and Goose for Cloud-Native Agent Platforms"
 - Full recordings, event links, and speaker profile: https://amanmundra.com/#talks
